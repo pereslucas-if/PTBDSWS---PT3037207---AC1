@@ -1,8 +1,10 @@
-from flask import Flask,
-request, # Guarda as informações trazidas pelo navegador do usuario como ip, qual navegador esta sendo utilizado, dados de formularios, etc
-make_response, # Serve pra montar uma resposta HTTP customizad
-redirect, # Redirecionar o Usuario
-abort # Interromper e mandar pro 404
+from flask import (
+    Flask,
+    request,        # Guarda as informações trazidas pelo navegador do usuário como IP, qual navegador está sendo utilizado, dados de formulários, etc.
+    make_response,  # Serve pra montar uma resposta HTTP customizada
+    redirect,       # Redirecionar o usuário
+    abort           # Interromper e mandar pro 404
+)
 
 app = Flask(__name__)
 
